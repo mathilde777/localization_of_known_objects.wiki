@@ -75,6 +75,10 @@ File Descriptions
 
 10. Task.h
     - Defines the structure for tasks.
+The task types are as follows:
+* 0 -> find
+* 1-> add
+* 2 -> update
 
 11. TaskFunctions.cpp / TaskFunctions.h
     - Contains various utility functions for task management. used by UpdateTask and FindTask
