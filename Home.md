@@ -5,47 +5,47 @@ This project is a comprehensive implementation for managing various tasks relate
 
 Directory Structure
 -------------------
-masterThesis-clean_up/
-│
-├── 2dDetection.cpp
-├── AddTask.h
-├── Addtask.cpp
-├── BaseTask.h
-├── Box.h
-├── CMakeLists.txt
-├── CMakeLists.txt.user
-├── Database.cpp
-├── Database.h
-├── Detection2D.cpp
-├── Detection2D.h
-├── Detection3D.cpp
-├── Detection3D.h
-├── FindTask.cpp
-├── FindTask.h
-├── PhotoProcessing.h
-├── Result.h
-├── Task.h
-├── TaskFunctions.cpp
-├── TaskFunctions.h
-├── TaskManager.cpp
-├── TaskManager.h
-├── TaskPreparer.cpp
-├── TaskPreparer.h
-├── UpdateTask.cpp
-├── UpdateTask.h
-├── addTask.cpp
-├── functions.cpp
-├── .gitignore
-├── knownBox.h
-├── main.cpp
-├── mainwindow.cpp
-├── mainwindow.h
-├── mainwindow.ui
-├── simulation_en_150.ts
-└── task.cpp
+* masterThesis-clean_up/
+* 2dDetection.cpp
+* AddTask.h
+* Addtask.cpp
+* BaseTask.h
+* Box.h
+* CMakeLists.txt
+* CMakeLists.txt.user
+* Database.cpp
+* Database.h
+* Detection2D.cpp
+* Detection2D.h
+* Detection3D.cpp
+* Detection3D.h
+* FindTask.cpp
+* FindTask.h
+* PhotoProcessing.h
+* Result.h
+* Task.h
+* TaskFunctions.cpp
+* TaskFunctions.h
+* TaskManager.cpp
+* TaskManager.h
+* TaskPreparer.cpp
+* TaskPreparer.h
+* UpdateTask.cpp
+* UpdateTask.h
+* addTask.cpp
+* functions.cpp
+* .gitignore
+* knownBox.h
+* main.cpp
+* mainwindow.cpp
+* mainwindow.h
+* mainwindow.ui
+* simulation_en_150.ts
+* task.cpp
 
 File Descriptions
 -----------------
+
 1. AddTask.h / Addtask.cpp
    - Header and implementation for executing box additions.
 
@@ -96,4 +96,3 @@ File Descriptions
 
 23. mainwindow.cpp / mainwindow.h / mainwindow.ui
     - Implements the main window of the GUI.
-
